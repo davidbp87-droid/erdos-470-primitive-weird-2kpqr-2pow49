@@ -1,0 +1,22 @@
+k=1 cand_k=18 cand=18 terms=2 elapsed=0.0s
+DONE X=562949953421312 cand=18 greedy_ok=14 interval_ok=0 rand_ok=2 exact_tested=2 exact_semi=0 weird_nonprim=0 terms=2 elapsed=0.0s
+k=2 cand_k=182 cand=182 terms=7 elapsed=0.0s
+DONE X=562949953421312 cand=182 greedy_ok=140 interval_ok=0 rand_ok=35 exact_tested=7 exact_semi=0 weird_nonprim=0 terms=7 elapsed=0.0s
+k=3 cand_k=3980 cand=3980 terms=12 elapsed=0.0s
+DONE X=562949953421312 cand=3980 greedy_ok=3587 interval_ok=0 rand_ok=381 exact_tested=12 exact_semi=0 weird_nonprim=0 terms=12 elapsed=0.0s
+k=4 cand_k=18682 cand=18682 terms=18 elapsed=0.1s
+DONE X=562949953421312 cand=18682 greedy_ok=15540 interval_ok=0 rand_ok=3124 exact_tested=18 exact_semi=0 weird_nonprim=0 terms=18 elapsed=0.1s
+k=5 cand_k=212352 cand=212352 terms=41 elapsed=0.2s
+DONE X=562949953421312 cand=212352 greedy_ok=188988 interval_ok=0 rand_ok=23323 exact_tested=41 exact_semi=0 weird_nonprim=0 terms=41 elapsed=0.2s
+k=6 cand_k=2726928 cand=2726928 terms=129 elapsed=2.4s
+DONE X=562949953421312 cand=2726928 greedy_ok=2533381 interval_ok=0 rand_ok=193418 exact_tested=129 exact_semi=0 weird_nonprim=0 terms=129 elapsed=2.4s
+k=7 cand_k=41726818 cand=41726818 terms=135 elapsed=30.9s
+DONE X=562949953421312 cand=41726818 greedy_ok=40260142 interval_ok=0 rand_ok=1466541 exact_tested=135 exact_semi=0 weird_nonprim=0 terms=135 elapsed=30.9s
+k=8 cand_k=56096867 cand=56096867 terms=52 elapsed=53.3s
+DONE X=562949953421312 cand=56096867 greedy_ok=50569980 interval_ok=0 rand_ok=5526835 exact_tested=52 exact_semi=0 weird_nonprim=0 terms=52 elapsed=53.3s
+k=9 cand_k=116169219 cand=116169219 terms=29 elapsed=142.1s
+DONE X=562949953421312 cand=116169219 greedy_ok=95651004 interval_ok=0 rand_ok=20518186 exact_tested=29 exact_semi=0 weird_nonprim=0 terms=29 elapsed=142.1s
+k=10 cand_k=135190267 cand=135190267 terms=11 elapsed=201.9s
+DONE X=562949953421312 cand=135190267 greedy_ok=97619458 interval_ok=0 rand_ok=37570798 exact_tested=11 exact_semi=0 weird_nonprim=0 terms=11 elapsed=201.9s
+k=11 cand_k=0 cand=0 terms=0 elapsed=0.0s
+DONE X=562949953421312 cand=0 greedy_ok=0 interval_ok=0 rand_ok=0 exact_tested=0 exact_semi=0 weird_nonprim=0 terms=0 elapsed=0.0s
